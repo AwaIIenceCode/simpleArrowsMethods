@@ -10,7 +10,7 @@ const isAdult = (age) =>
     return age >= minAge;
 }
 
-let userNames = ["oleg, anna, vlad"];
+let userNames = ["oleg", "anna", "vlad"];
 let upperNames = userNames.map(name => name.toUpperCase());
 
 // funnction for start the program
